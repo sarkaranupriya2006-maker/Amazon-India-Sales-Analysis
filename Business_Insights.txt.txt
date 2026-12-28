@@ -1,0 +1,171 @@
+AMAZON INDIA SALES DASHBOARD
+BUSINESS INSIGHTS AND FINDINGS
+
+1. OVERALL BUSINESS PERFORMANCE
+
+The analysis of 10,000 sales records reveals the following overall business performance:
+
+- Total Sales: ₹15,57,89,900 (approximately ₹15.58 Crore)
+- Total Profit: ₹3,31,67,010 (approximately ₹3.32 Crore)
+- Total Orders: 10,000
+- Total Units Sold: 24,926
+- Average Order Value: Approximately ₹15,579
+- Overall Profit Margin: Approximately 21.29%
+
+These figures provide an overview of the sales and profitability recorded in the dataset.
+
+2. CATEGORY-WISE SALES INSIGHTS
+
+The category-wise analysis shows that Electronics & Mobiles is the leading product category.
+
+Sales distribution:
+
+- Electronics & Mobiles: ₹12.36 Crore (79.3%)
+- Home & Kitchen: ₹1.80 Crore (11.5%)
+- Apparel & Fashion: ₹98.31 Lakh (6.3%)
+- Beauty & Personal Care: ₹28.89 Lakh (1.9%)
+- Pantry & Groceries: ₹15.27 Lakh (1.0%)
+
+Key Finding:
+
+Electronics & Mobiles contributes approximately 79.3% of total sales, making it the dominant category in the dataset.
+
+Home & Kitchen is the second-largest category in terms of sales.
+
+3. PRODUCT-WISE SALES INSIGHTS
+
+The product-wise analysis identifies the following five leading products by sales:
+
+1. Laptop Backpack: ₹2,65,29,187.41
+2. Power Bank 20000mAh: ₹2,55,48,449.07
+3. 5G Smartphone: ₹2,43,30,766.23
+4. Wireless Earbuds: ₹2,38,48,640.89
+5. Smartwatch: ₹2,33,12,463.47
+
+Key Finding:
+
+The five leading products by sales belong to the electronics and accessories segment.
+
+Laptop Backpack records the highest sales among the individual products in the dataset.
+
+4. ORDER STATUS INSIGHTS
+
+The order status analysis shows the following distribution:
+
+- Delivered: 8,147 orders (81.47%)
+- Shipped: 868 orders (8.68%)
+- Cancelled: 500 orders (5.00%)
+- Returned: 485 orders (4.85%)
+
+Key Finding:
+
+Most orders are marked as Delivered, representing approximately 81.47% of all orders.
+
+Cancelled and Returned orders together account for 9.85% of total orders.
+
+This information can help businesses monitor order fulfilment and customer service performance.
+
+5. PAYMENT METHOD INSIGHTS
+
+The payment method analysis shows the following sales distribution:
+
+- UPI: ₹7,85,15,436.26
+- Credit/Debit Card: ₹3,10,69,230.90
+- Cash on Delivery (COD): ₹2,31,01,583.64
+- Net Banking: ₹1,54,19,486.46
+- Amazon Pay Later: ₹76,84,156.63
+
+Key Finding:
+
+UPI is the leading payment method, contributing approximately 50.4% of total sales.
+
+Credit/Debit Cards represent the second-largest payment category, contributing approximately 19.9% of total sales.
+
+6. STATE-WISE SALES INSIGHTS
+
+The state-wise analysis identifies the following leading states by sales:
+
+1. Maharashtra: ₹2,95,54,237.21
+2. Karnataka: ₹2,44,15,704.16
+3. Delhi: ₹2,23,61,687.04
+4. Tamil Nadu: ₹1,78,89,855.25
+5. Uttar Pradesh: ₹1,41,40,675.36
+
+Key Finding:
+
+Maharashtra contributes the highest sales among the ten states covered in the dataset.
+
+Karnataka and Delhi are the second and third highest contributors respectively.
+
+These findings help identify important geographical markets.
+
+7. MONTHLY SALES INSIGHTS
+
+The monthly sales analysis covers January 2024 to August 2026.
+
+Key Findings:
+
+- Highest Monthly Sales: July 2026
+- Sales in July 2026: ₹64,43,679.00
+- Lowest Monthly Sales: April 2025
+- Sales in April 2025: ₹38,89,801.47
+
+Key Observation:
+
+Monthly sales vary throughout the analysed period.
+
+July 2026 recorded the highest monthly sales, while April 2025 recorded the lowest monthly sales.
+
+This analysis helps understand monthly sales fluctuations and identify periods of relatively higher or lower sales performance.
+
+8. FULFILMENT INSIGHTS
+
+The dataset also provides information about three fulfilment methods.
+
+- Amazon (FBA): 7,054 orders
+- Seller Flex: 1,966 orders
+- Merchant (FBM): 980 orders
+
+Key Finding:
+
+Amazon (FBA) accounts for approximately 70.5% of total orders and contributes approximately 69% of total sales.
+
+It is the most widely used fulfilment method in the dataset.
+
+9. BUSINESS RECOMMENDATIONS
+
+Based on the analysis, the following recommendations can be considered:
+
+1. Focus on maintaining the performance of the Electronics & Mobiles category because it contributes the largest share of total sales.
+
+2. Monitor the availability and inventory of leading products such as Laptop Backpack, Power Bank 20000mAh, and 5G Smartphone.
+
+3. Continue monitoring UPI transactions because UPI represents the largest share of sales by payment method.
+
+4. Pay attention to geographical markets such as Maharashtra, Karnataka, and Delhi, which contribute significantly to overall sales.
+
+5. Monitor cancelled and returned orders to understand possible operational issues and improve customer satisfaction.
+
+6. Study monthly sales fluctuations to support better planning and inventory management.
+
+7. Monitor fulfilment performance across Amazon (FBA), Seller Flex, and Merchant (FBM).
+
+10. IMPORTANT DATA INTERPRETATION NOTE
+
+The total sales value mentioned in this report is calculated by summing the Total_Sales_INR column across all 10,000 records.
+
+It includes records marked as Delivered, Shipped, Returned, and Cancelled.
+
+Therefore, the reported total represents the raw sum of the dataset's sales column and should not automatically be interpreted as realised revenue.
+
+Returned and Cancelled records have zero recorded profit in this dataset.
+
+The distinction between total recorded sales and completed-order revenue should be considered while interpreting business performance.
+
+11. CONCLUSION
+
+The analysis demonstrates that Electronics & Mobiles is the dominant sales category, UPI is the leading payment method, Maharashtra is the highest-contributing state, and Amazon (FBA) is the most commonly used fulfilment method.
+
+The dashboard converts the sales dataset into meaningful business information through six major analytical views.
+
+These findings can support business monitoring, product planning, geographical analysis, and informed decision-making.
